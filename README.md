@@ -1,7 +1,11 @@
-# Apple iPhone 18 Pro design system
+# iPhone 18 Pro
 
-A static, interactive reconstruction of the [Refero Styles study](https://styles.refero.design/style/40be36d7-7fe6-4451-9f2d-7ceccfd43be8). It includes hardware previews, a copyable color palette, a 17-step type scale and downloadable Markdown, Tailwind, CSS and JSON references.
+A scroll-driven product showcase for iPhone 18 Pro and iPhone 18 Pro Max. The opening hardware sequence responds to scroll position in either direction. Below it are five playable highlights, a finish explorer, interactive camera examples, battery and performance chapters, and model comparisons.
 
-Serve the repository root with any static HTTP server. For example, run `python -m http.server 8000` and open `http://localhost:8000`.
+- [Live showcase](https://sugarvei.github.io/iphone-18-pro-design-system/)
+- [Portfolio edition](https://works.sugarv.mom/iphone-18-pro-design-system/)
+- [Apple’s original product page](https://www.apple.com/iphone-18-pro/)
 
-The reference study and Refero branding belong to Refero. Apple product imagery and trademarks belong to their respective owners. The implementation and descriptive text were independently prepared for this reproduction. Additional preview clips link to Refero's media servers. Inter, JetBrains Mono and Libre Caslon Display are distributed under the SIL Open Font License, with notices in `assets/`.
+The site uses plain HTML, CSS and JavaScript. Run `python -m http.server 8000` from the repository root and visit `http://localhost:8000/`.
+
+Apple owns the product photography, film, trademarks and product information. This independent implementation serves optimized product images and short animations locally. The optional full-length film streams from Apple. Its fallback player uses hls.js, with its license in `assets/product/player/LICENSE.txt`.
